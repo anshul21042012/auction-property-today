@@ -210,7 +210,7 @@
       if (!confirmLogout) return;
 
       if (window.supabaseClient) {
-        await window.supabaseClient.auth.signOut();
+        window.supabaseClient.auth.signOut().catch(err => console.warn("Supabase signOut failed:", err));
       }
       localStorage.removeItem("sb-xqhrjhvbustdwmrmikya-auth-token");
       localStorage.removeItem("isAdmin");
