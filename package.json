@@ -1,0 +1,25 @@
+{
+  "name": "auction-property-today",
+  "version": "1.0.0",
+  "description": "Verified premium real estate auctions across India. Transparent bank liquidations, Lutyens' bungalows, BKC penthouses, and beachfront Goa villas.",
+  "scripts": {
+    "dev": "npx http-server . -p 3000",
+    "lint": "echo 'No linter configured' && exit 0",
+    "test": "echo 'No tests configured' && exit 0"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anshul21042012/auction-property-today.git"
+  },
+  "keywords": [
+    "real-estate",
+    "auctions",
+    "property",
+    "india"
+  ],
+  "author": "AuctionPropertyToday",
+  "license": "MIT"
+}
